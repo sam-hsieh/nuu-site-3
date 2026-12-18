@@ -1,0 +1,113 @@
+.cover {
+    display: flex;
+    width: 90%;
+    margin: 0 auto;
+    padding-bottom: 6vmin;
+    gap: 6vmin;
+    border-bottom: 1px solid #3e4a44;
+    justify-content: center;
+
+    @media (max-width: 768px) {
+        flex-wrap: wrap;
+    }
+
+    .col {
+        flex-basis: 40%;
+
+        @media (max-width: 768px) {
+            flex-basis: 100%;
+        }
+    }
+
+    .cover-img {
+        width: 100%;
+        aspect-ratio: 2/3;
+        object-fit: cover;
+        transition: all 1s ease;
+
+        @starting-style {
+            margin-top: -50px;
+            opacity: 0;
+
+        }
+    }
+
+    .cover-txt {
+        font-family: "Noto Serif TC", serif;
+        font-size: 4rem;
+        font-weight: 900;
+        color: #2b302d;
+        margin: 1rem 0;
+        line-height: 1;
+    }
+
+    .cover-content {
+        display: flex;
+        flex-direction: column;
+        gap: 1vmin;
+        height: 100%;
+
+        .cover-txt-space {
+            flex-grow: 1;
+            width: 5px;
+            margin-left: 1vmin;
+            background-color: #a9b8aa;
+        }
+    }
+
+
+}
+
+.features {
+    display: flex;
+    width: 90%;
+    margin: 6vmin auto;
+    gap: 6vmin;
+    align-items: center;
+    justify-content: center;
+
+    @media (max-width: 768px) {
+        flex-wrap: wrap;
+    }
+
+    h3 {
+        font-family: "Noto Serif TC", serif;
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        color: #5f7465;
+    }
+
+    .info {
+        flex-grow: 1;
+        font-family: "Ibarra Real Nova", serif;
+
+        @media (max-width: 768px) {
+            width: 100%;
+            order: 2;
+        }
+    }
+
+    .picture {
+        width: 250px;
+        flex-shrink: 0;
+        transition: all 0.5s ease;
+
+        @media (max-width: 768px) {
+            width: 80%;
+            order: 1;
+        }
+    }
+
+    &:hover .picture {
+        width: 300px;
+    }
+}
+
+.img-circle {
+    max-width: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+    display: block;
+    margin: 0 auto;
+}

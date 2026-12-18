@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@200..900&display=swap');
+/* 手機版漢堡選單（@import 必須寫在檔案最上面，其他規則之前） */
+@import url('menu.css');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     line-height: 1.6;
+     
+}
+body {
+    background-color: #f2f0eb;
+}
+header {
+    height: 150px;
+    color: #3e4a44;
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.12);
+    background-color: #fbfaf7;
+}
+h1 {
+    text-align: center;
+    /* 1rem = 16px */
+    font-size: min(3rem, 10vw);
+    /* line-height: 150px; */
+    padding-top: 51px;
+}
+h1>span {
+    font-weight: normal;
+    color: #7f9483;
+    padding-left: 8px;
+}
+nav {
+    background-color: #4b5550;
+    /* display: flex;
+    justify-content: center; */
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    width: 95px;
+    height: 48px;
+    display: inline-block;
+    text-align: center;
+    line-height: 48px;
+    transition: width 0.3s, background-color 1s;
+    &:hover {
+        background-color: #2e3632;
+        width: 130px;
+    }
+}
+nav a.active {
+    background-color: #5f7465;
+    cursor: default;
+    pointer-events: none;
+}
+.page-title {
+    background-color: #d5dbd2;
+    background-image: url('../img/page-title.png');
+    background-repeat: no-repeat;
+    background-position: right top;
+    background-size: auto 100%;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    padding-left: 2rem;
+    margin-bottom: 6vmin;
+    animation: title-fade-up 2s forwards;
+    /*transition: background-size 2s, padding-left 3s;
+     @starting-style {
+        background-size: auto 150%;
+        padding-left: 8rem;
+    } */
+    & h2 {
+        font-size: 3rem;
+        font-weight: 900;
+    }
+}
+
+
+h3 {
+    font-size: 30px;
+}
+.color-primary {
+    color: #3e4a44;
+}
+.container {
+    width: min(90%, 1280px);
+    margin: 6vmin auto;
+}
+.text-center {
+    text-align: center;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+footer {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    background-color: #2e3632;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 6vmin;
+    & h3 {
+        font-size: 24px;
+    }
+    & a {
+        color: #d9e3d4;
+        text-decoration: underline;
+    }
+}
+
+@keyframes title-fade-up {
+    0% {
+         background-size: auto 150%;
+        padding-left: 8rem;
+    }
+    100% {
+        background-size: auto 100%;
+        padding-left: 2rem;
+    }
+}

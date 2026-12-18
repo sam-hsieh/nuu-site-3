@@ -1,0 +1,34 @@
+:root {
+    interpolate-size: allow-keywords;
+}
+
+details {
+    cursor: pointer;
+    border: 1px solid #b9c1b6;
+    border-radius: 4px;
+    padding: 1rem;
+    margin: 2rem 0;
+    color: #2b302d;
+}
+
+details {
+    &[open] summary {
+        border-bottom: 1px solid #b9c1b6;
+        padding-bottom: 1rem;
+        margin-bottom: 1rem;
+
+    }
+
+    summary::marker {
+        color: #b86b52;
+    }
+
+    summary::before {
+        content: 'Q: ';
+    }
+}
+
+.video iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
