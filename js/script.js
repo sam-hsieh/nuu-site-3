@@ -1,6 +1,11 @@
 const nav=document.querySelector('nav');
 const links=nav.querySelectorAll('a');
-const currentUrl=window.location.href;
+let currentUrl=window.location.href;
+
+// 首頁網址結尾是 /，補上 index.html 才對得到導覽列的連結
+if (currentUrl.endsWith('/')) {
+    currentUrl += 'index.html';
+}
 
 links.forEach(link => {
     if (link.href === currentUrl) {
